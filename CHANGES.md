@@ -1,3 +1,7 @@
+
+- Fix `G.request_animation_frame` with `wasm_of_ocaml`: the timestamp
+  was passed to the callback without being converted to a float.
+
 v0.1.0 2026-11-22 Zagreb
 -------------------------
 

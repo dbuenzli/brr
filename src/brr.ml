@@ -2357,6 +2357,7 @@ module G = struct
   type animation_frame_id = int
 
   let request_animation_frame f =
+    let f now = f (Jv.to_float now) in
     Jv.to_int @@ Jv.call Jv.global "requestAnimationFrame"
       [|Jv.callback ~arity:1 f|]
 
